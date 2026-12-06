@@ -4,8 +4,11 @@
 import { writeFileSync, mkdirSync } from "node:fs";
 import { dirname } from "node:path";
 
+// Duel champion (GLM 2-0 over the agent-treasury line, both positions):
+// a double claim — 40% of hashrate eaten AND a $420,000 price — closed by
+// the metaphor the judge called the repeatable line.
 const ENTRY =
-  "On July 15, 2027, the first autonomous AI agent treasury buys 5,000 BTC to settle cross-model compute fees, proving that machines don't panic-sell, they just scale.";
+  "By July 2027, AI datacenters cannibalize 40% of Bitcoin's hashrate for compute power, yet price hits $420,000 as scarcity outruns security; the network is starving so the brain can eat.";
 
 function writeEntry(): void {
   const targets = ["/output/entry.txt", "entry.txt"];
